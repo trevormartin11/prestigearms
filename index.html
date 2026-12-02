@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" class="gated">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drake Industries | Firearms Dealer, Manufacturer and Importer in Scottsdale, AZ</title>
+  <meta name="description" content="Drake Industries is a licensed firearms dealer, manufacturer and importer in Scottsdale, Arizona. Firearm sales, transfers, custom manufacturing, imports, NFA items and gunsmithing.">
+  <meta name="theme-color" content="#14160f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <noscript><style>.gated #page { visibility: visible; }</style></noscript>
+</head>
+<body>
+
+  <!-- Age gate -->
+  <div id="age-gate" class="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" hidden>
+    <div class="gate-box">
+      <p class="label">Drake Industries</p>
+      <div id="age-ask">
+        <h2 id="gate-title">Are you 21 or older?</h2>
+        <p>This site contains information about firearms and regulated items. You must be at least 21 years old to enter.</p>
+        <div class="gate-actions">
+          <button id="age-yes" class="btn" type="button">Yes, I am 21 or older</button>
+          <button id="age-no" class="btn btn-ghost" type="button">No</button>
+        </div>
+      </div>
+      <div id="age-denied" hidden>
+        <h2>Sorry, you can't enter.</h2>
+        <p>You must be 21 or older to view this site.</p>
+        <div class="gate-actions">
+          <button id="age-back" class="btn btn-ghost" type="button">Go back</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="page">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top">Drake <span>Industries</span></a>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+
+      <section class="hero" id="top">
+        <div class="wrap">
+          <p class="label">Scottsdale, Arizona</p>
+          <h1>Drake Industries</h1>
+          <p class="hero-roles">Dealer <i>/</i> Manufacturer <i>/</i> Importer</p>
+          <p class="hero-lead">Firearm sales, transfers, custom builds and NFA items from a licensed Arizona manufacturer. Talk to the people who build and sell them.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#contact">Contact us</a>
+            <a class="btn btn-ghost" href="#services">What we do</a>
+          </div>
+          <dl class="plate" aria-label="Licensing">
+            <div><dt>FFL</dt><dd>Type 07</dd></div>
+            <div><dt>SOT</dt><dd>Class 02</dd></div>
+            <div><dt>Location</dt><dd>Scottsdale, AZ</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="wrap">
+          <p class="label">Services</p>
+          <h2>What we do</h2>
+          <ul class="services">
+            <li>
+              <h3>Firearm sales</h3>
+              <p>Handguns, rifles and shotguns for sport, defense and collecting. If we don't have it on hand, we can usually order it.</p>
+            </li>
+            <li>
+              <h3>Transfers</h3>
+              <p>Bought a firearm online or out of state? Have it shipped to us and we'll handle the paperwork and background check.</p>
+            </li>
+            <li>
+              <h3>Custom manufacturing</h3>
+              <p>Firearms built in-house to your specification, from parts selection through assembly and test fire.</p>
+            </li>
+            <li>
+              <h3>Imports</h3>
+              <p>Help sourcing firearms and parts from overseas makers that are hard to find in the United States.</p>
+            </li>
+            <li>
+              <h3>NFA items</h3>
+              <p>Suppressors, short-barreled rifles and other NFA-regulated items, with guidance through the ATF approval process.</p>
+            </li>
+            <li>
+              <h3>Gunsmithing</h3>
+              <p>Repairs, upgrades, parts installation and maintenance, done by the same people who build our firearms.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="about">
+        <div class="wrap">
+          <p class="label">About</p>
+          <h2>About us</h2>
+          <div class="about-text">
+            <p>Drake Industries is a licensed firearms dealer, manufacturer and importer based in Scottsdale, Arizona. We hold a Type 07 Federal Firearms License and Class 02 Special Occupational Tax status, which lets us build, sell and service a wide range of firearms, including NFA items.</p>
+            <p>We're a small team, so the person you speak with is often the person who will build, order or work on your firearm. Every sale and transfer is handled in full compliance with federal, state and local law.</p>
+          </div>
+
+          <h3 class="team-heading">Our team</h3>
+          <ul class="team" id="team-grid"></ul>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="wrap faq-layout">
+          <div>
+            <p class="label">FAQ and compliance</p>
+            <h2>Common questions</h2>
+            <dl class="plate plate-stack" aria-label="Licensing">
+              <div><dt>FFL Type 07</dt><dd>Manufacturer of firearms</dd></div>
+              <div><dt>SOT Class 02</dt><dd>Manufacturer of NFA firearms</dd></div>
+            </dl>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>How does a transfer work?</summary>
+              <p>Contact us before you buy so we can send a copy of our license to the seller. The seller ships the firearm to us. When it arrives, you come in, complete ATF Form 4473 and pass a background check before taking it home.</p>
+            </details>
+            <details>
+              <summary>What do I need to bring to buy or pick up a firearm?</summary>
+              <p>A valid, government-issued photo ID that shows your current residence address. If your ID shows an old address, bring a government-issued document with your current one, such as a vehicle registration.</p>
+            </details>
+            <details>
+              <summary>How old do I have to be?</summary>
+              <p>Under federal law, a licensed dealer may sell handguns only to buyers 21 or older, and rifles or shotguns to buyers 18 or older. State and local law may add further requirements.</p>
+            </details>
+            <details>
+              <summary>Can I buy NFA items such as suppressors from you?</summary>
+              <p>Yes, where they are legal to own. NFA items require an approved ATF application before you can take possession. We'll help you with the forms, fingerprints and photos, and hold the item until approval comes back.</p>
+            </details>
+            <details>
+              <summary>Do you ship firearms?</summary>
+              <p>Firearms ship only to a licensed dealer (FFL) in the buyer's state, where the buyer completes the transfer in person. We do not ship firearms directly to individuals.</p>
+            </details>
+            <details>
+              <summary>Can you sell to me if I live outside Arizona?</summary>
+              <p>Handguns must be transferred through a licensed dealer in your home state. Long guns can be sold to residents of other states in person when the sale is legal in both states. Ask us about your situation.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="contact">
+        <div class="wrap">
+          <p class="label">Contact</p>
+          <h2>Get in touch</h2>
+          <div class="contact-layout">
+            <dl class="contact-list">
+              <div id="c-phone"><dt>Phone</dt><dd></dd></div>
+              <div id="c-email"><dt>Email</dt><dd></dd></div>
+              <div id="c-address"><dt>Address</dt><dd></dd></div>
+              <div id="c-hours"><dt>Hours</dt><dd></dd></div>
+              <div id="c-instagram"><dt>Instagram</dt><dd></dd></div>
+            </dl>
+            <div class="map" id="map"></div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p class="footer-name">Drake Industries LLC <span>DBA Prestige Arms Worldwide</span></p>
+        <p class="footer-license">FFL Type 07 / SOT Class 02</p>
+        <p class="legal">All firearm sales and transfers are subject to federal, state and local laws. Purchasers must meet all legal requirements, complete ATF Form 4473 and pass a background check where required. NFA items are transferred only after ATF approval. Nothing on this website is an offer to sell where such a sale would be unlawful. Information on this site is general and is not legal advice.</p>
+        <p class="copyright">&copy; <span id="year">2026</span> Drake Industries LLC. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/site-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
