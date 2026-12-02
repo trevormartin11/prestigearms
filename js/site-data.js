@@ -26,7 +26,7 @@ window.SITE = {
     email: "",
     addressLine1: "7735 E Evans Rd #103",
     addressLine2: "Scottsdale, AZ 85260",
-    hours: "Call for current hours",
+    hours: "By appointment only",
     instagram: ""   /* full link, example: "https://www.instagram.com/yourhandle" */
   }
 };
